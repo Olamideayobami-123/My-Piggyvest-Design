@@ -809,6 +809,9 @@
         font-weight: 900;
         letter-spacing: -3px;
     }
+    #join h1{
+        text-align: center;
+    }
     #people p{
         font-family: "Plus Jakarta Sans", sans-serif;
         font-size: 17px;
