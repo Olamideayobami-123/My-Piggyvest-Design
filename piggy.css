@@ -825,6 +825,10 @@
         font-weight: 800;
         letter-spacing: -1px;
     }
+    #features{
+        justify-content: center;
+        align-items: center;
+    }
     #features-body p{
         font-family: "Plus Jakarta Sans", sans-serif;
         font-size: 14px;
@@ -843,6 +847,9 @@
         border-radius: 20px;
         margin-left: 5px;
         left: 0;
+    }
+    #features-link a{
+        text-decoration: none;
     }
     #features-link img{
         width: 130px !important;
