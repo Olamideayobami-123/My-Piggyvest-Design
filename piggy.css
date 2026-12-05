@@ -1,0 +1,1915 @@
+    html, body {
+        max-width: 100%;
+        overflow-x: clip;
+    }
+    .reveal-shrink {
+        opacity: 0;
+        scale: 1.15;
+        transition: opacity 1.1s ease-out, scale 1.1s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-shrink.active {
+        opacity: 1;
+        scale: 1;
+    }
+
+    #nav-lists{
+        color: #3d4f60;
+        font-weight: 600;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        padding-top: 4px;
+    }
+    #menu-contents p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    #nav{
+        background-color: #F2F7F8;
+        padding: 10px 10px 10px 45px;
+        max-width: 100%;
+        width: 100%;
+        /* margin-left: 20px; */
+    }
+    #nav-btn1{
+        padding: 15px 20px;
+        background-color: #0c1825;
+        border: none;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 27px;
+        letter-spacing: -0.48px;
+        border-radius: 13px;
+        color: white;
+        margin-left: 300px;
+        margin-bottom: 10px;
+        margin-top: 10px;
+
+    }
+    #nav-btn2{
+        padding: 15px 20px;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-color: #F2F7F8;
+        border: solid  1px black;
+        border-radius: 13px;
+        justify-items: center;
+        margin-bottom: 10px;
+        margin-top: 10px;
+        align-items: center;
+    }
+    .spinner-slow {
+        animation-duration: 7s;
+    }
+    #section1{
+        background-color: #F2F7F8;
+        max-height: 1500px;
+    }
+    #connects{
+        padding-top: 200px;
+    }
+    #better-way h1{
+        /* font-family: "Plus Jakarta Sans", sans-serif; */
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        color: #1f2a41;
+        max-width: 100%;
+        overflow-y: hidden;
+    }
+    #button{
+        justify-content: space-around;
+    }
+    #Piggyvest-helps p{
+        font-family: "Outfit", sans-serif;
+        color: #3d4f60;
+        font-size: 17px;
+    }
+    #btn-apple{
+        background-color: #1734CA;
+        border: none;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 600;
+        line-height: 27px;
+        letter-spacing: -0.48px;
+    }
+    #btn-apple span{
+        background-color: #1734CA;
+    }
+    #btn-google{
+        background-color: white;
+        border: none;
+        color: #122231;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 600;
+        line-height: 27px;
+        letter-spacing: -0.48px;
+    }
+    #btn-google span{
+        background-color: white;
+    }
+    #intro-image{
+        margin-top: 30px;
+        border-radius: 30px;
+        /* position: relative; */
+        max-width: 100%;
+    }
+    #interaction{
+        max-width: 100%;
+        width: 100%;
+        /* overflow-y: hidden; */
+    }
+    .slow-gentle-fade {
+    --animate-duration: 8s; 
+    --animate-delay: 0.4s;  
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .sloow-gentle-fade {
+    --animate-duration: 4s; 
+    --animate-delay: 0.4s;  
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes shrinkFadeIn {
+        0% {
+            opacity: 0;
+            transform: scale(1.15); 
+        }
+        100% {
+            opacity: 1;
+        }
+        }
+        .shrink-fade-in{
+        opacity: 0;
+        animation: shrinkFadeIn 3s cubic-bezier(0.16, 1, 0.3, 1) forwards 1s;
+        }
+    #padlock{
+        width: 40%;
+        top: 21%;
+        left: 31%;
+    }
+    #security{
+        padding-top: 130px;
+        padding-bottom: 90px;
+    }
+    #security-p{
+        /* margin-left: -80px; */
+    }
+    #security-p h3{
+        font-family: "Outfit", sans-serif;
+        letter-spacing: -3px;
+        color: #1f2a41;
+        font-weight: 900;
+        font-size: 24px;
+    }
+    #security-p p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        letter-spacing: -0.48px;
+        color: #3d4f60;
+    }
+    #security-btn{
+        background-color: white;
+        border: none;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 600;
+        letter-spacing: -0.48px;
+        line-height: 27px;
+        color: #1B2A39;
+    }
+    #question{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        color: #257af5;
+    }
+    #auto {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    #auto img{
+        display: block;
+        width: 100%;
+        height: auto;
+        transition: opacity 0.3s ease;
+    }
+    #auto #automated2 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        opacity: 0;
+        margin: 0 auto;
+    }
+    #auto:hover #automated {
+        opacity: 0;
+    }
+    #auto:hover #automated2{
+        opacity: 1;
+        animation: gentleShake 0.5s ease-in-out;
+    }
+    @keyframes gentleShake {
+        0%   { transform: translateX(0) rotate(0deg); }
+        20%  { transform: translateX(-6px) rotate(-1.5deg); }
+        40%  { transform: translateX(6px) rotate(1.5deg); }
+        60%  { transform: translateX(-4px) rotate(-1deg); }
+        80%  { transform: translateX(4px) rotate(1deg); }
+        100% { transform: translateX(0) rotate(0deg); }
+    }
+
+    #section2{
+        padding: 80px;
+        background-color: white;
+        /* border-radius: 100px;         */
+        border-bottom-left-radius: 100px;
+        border-bottom-right-radius: 100px;
+    }
+    #section2 h3{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        color: #122231;
+    }
+    #section2 p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        color: #122231;
+    }
+    #automated-body h4, #fixed-body h4, #goal-body h4, #emergency-body h4, #dollar-body h4, #rent-body h4{
+        font-family: "Outfit", sans-serif;
+        /* font-family: "Plus Jakarta Sans", sans-serif; */
+    }
+    #automated-body p, #automated-body a, #fixed-body p, #goal-body p, #emergency-body p, #dollar-body p, #rent-body p, #fixed-body a, #goal-body a, #emergency-body a, #dollar-body a, #rent-body a{
+        color: #3d4f60;
+        font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    #toggler{
+    }
+    #interest-btn{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        margin-top: 30px;
+        background-color: blue;
+        border: 0;
+        color: white;
+        border-radius: 30px;
+        padding: 15px 15px;
+    }
+    #invokerDialog{
+        height: 100vh; 
+        max-height: 100%;
+    }
+    .dialog-h{
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        line-height: 38px;
+        color: #122231;
+        font-size: 48px;
+    }
+    .current{
+        font-family: "Outfit", sans-serif;
+        font-weight: 400;
+        line-height: 23px;
+        color: #060f21;
+        font-size: 18px;
+    }
+    #section3{
+        background-color: #060F21;
+        padding: 150px 60px 250px 50px;
+    }
+    #investify{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-color: #FFB8FF;
+        color: #6624CC;
+        display: block;
+        /* margin: 0 auto; */
+        max-width: 100px;
+        width: 100%;
+        padding: 10px 0px 30px 0px;
+        text-align: center;
+    }
+    #investify-w{
+
+    }
+    #start{
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        letter-spacing: -0.48px;
+        max-width: 750px;
+        width: 100%;
+    }
+    #start-p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        max-width: 550px;
+        width: 100%;
+    }
+    #extra{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        max-width: 360px;
+    }
+    #section4{
+        background-color: #F2F7F8;
+        height: 900px;
+        padding: 130px 30px 150px 0px;
+    }
+    #piggy-video{
+        object-fit: cover;
+        max-width: 100%;
+        width: 1000px;
+        min-height: 565px;
+        max-height: 765px;
+        z-index: 10;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* margin: 0px 150px 150px 20px; */
+        top: -250px;
+        /* left: 180px; */
+        border-radius: 30px;
+        box-shadow: 1px 2px 20px rgb(32, 32, 126);
+    }
+    .spin-slow{
+        animation: spin 60s linear infinite;
+    }
+    #saver{
+        justify-content: center;
+        align-content: center;
+        padding-top: 60px;
+    }
+    #saver h1{
+        font-family: "Outfit", sans-serif;
+        letter-spacing: -3px;
+    }
+    #saver p{
+        font-family: "Outfit", sans-serif;
+        /* padding: 0px 400px; */
+    }
+    @keyframes spin {
+        from {
+    transform: rotate(0deg);
+    }
+    to {
+    transform: rotate(360deg);
+    }
+    }    
+    #section5{
+        background-color: #060F21;
+        height: 700px;
+    }
+    #open-house{
+        margin: 210px 100px;
+    }
+    #open-house-dotted{
+        padding: 20px;
+        border: solid 2px #3d4f60;
+        border-style: dashed;
+    }
+    #open-house-body{
+        padding: 100px 0px;
+    }
+    #open-house-body img{
+        max-width: 550px;
+        width: 100%;
+    }
+    #open-house-w h1{
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        letter-spacing: -3px;
+    }
+    #open-house-w p{
+        font-family: "Outfit", sans-serif;
+        font-weight: 500;
+        color: #3d4f60;
+    }
+    #open-house-btn{
+        background-color: #1734CA;
+        font-weight: 500;
+        color: white;
+    }
+    #section6{
+        background-color: #F2F7F8;
+        height: 920px;
+        padding: 150px 80px 250px 80px;
+    }
+    #join{
+        font-family: "Outfit", sans-serif;
+        max-width: 600px;
+        width: 100%;
+        font-weight: 900;
+        letter-spacing: -3px;
+    }
+    #people p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 17px;
+        padding-top: 10px;
+        color: #3d4f60;
+    }
+    #people h4{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 16px;
+        padding-top: 10px;
+        font-weight: 800;
+        letter-spacing: -1px;
+    }
+    #features-body p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        padding-right: 10px;
+    }
+    #features-body{
+        position: relative;
+        display: flex;
+        background-color: white;
+        width: 720px;
+        bottom: -150px;
+        left: 300px;
+        align-items: center;
+        text-align: center;
+        padding: 20px 0px 20px 30px;
+        border-radius: 20px;
+    }
+    #footera{
+        background-color: #060F21;
+    }
+    #foot-1{
+        margin-top: 100px;
+        padding: 0px 10px;
+    }
+    .middle{
+        padding: 50px 20px;
+    }
+    #download{
+        font-family: "Outfit", sans-serif;
+        font-size: 44px;
+        font-weight: 900;
+        letter-spacing: -1.33px;
+        text-align: center;
+        color: white;
+    }
+    .button-around{
+        padding: 5px;
+        border: solid 1px #3d4f60;
+        border-radius: 20px;
+        border-style: dashed;
+    }
+    #foot-btn2{
+        background-color: black;
+        border: solid 1px #3d4f60;
+        color: #122231;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 600;
+        line-height: 27px;
+        letter-spacing: -0.48px;
+    }
+    #foot-btn2 span{
+        background-color: black;
+    }
+    #foot-list{
+        display: flex;
+        justify-content: space-between;
+        padding: 0px 40px 0px 0px;
+        border:solid 2px #3d4f60;
+        border-style: dashed;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+        font-size: 13px;
+        font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    #foot-list li{
+        display: block;
+        padding: 40px 40px 80px 40px;
+        border: solid 1.5px #3d4f60;
+        border-style: dashed;
+        border-left: none;
+        border-bottom: none;
+        border-top: none;
+        margin: 0px 30px;
+
+    }
+    #foot-list a{
+        color: #3d4f60;
+        text-decoration: none;
+        display: block;
+    }
+    #foot-list h6{
+        color: white;
+        display: block;
+    }
+    .browser-icon{
+        display: flex;
+    }
+    #better h6{
+        color: #a3c2df;
+    }
+
+@media (min-width: 0px) and (max-width: 500px) {
+    #intro-image{
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 10px 30px;
+        border-radius: 50px;
+    }
+    #nav{
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+    #nav img{
+        width: 240px;
+    }
+    #connects{
+        width: 100%;
+        max-width: 100%;
+        padding: 200px 15px 20px 15px;
+    }
+    #nav-btn1{
+    margin:0;
+    padding: 10px 70px;
+    }
+    #nav-btn2{
+    margin:20px 0px;
+    padding: 10px 120px;
+    }
+    #better-way h1{
+        font-size: 45px;
+        line-height: 60px;
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+        margin-top: 20px;
+    }
+    #piggy-icon{
+        width: 40px;
+        height: 40px;
+    }
+    #Piggyvest-helps{
+        padding-top: 80px;
+    }
+    #button{
+        justify-content: space-around;
+        padding-left: 20px;
+    }
+    #Piggyvest-helps p{
+        font-size: 16px;
+        text-align: center;
+        width: 1000px;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    #btn-google, #btn-apple{
+        margin: 15px 0px 15px 30px;
+        /* margin-top: 15px; */
+        padding: 10px 0px;
+        border-radius: 10px;
+    }
+    #btn-google span, #btn-apple span{
+        font-size: 12px;
+    }
+    #interaction{
+        /* padding-bottom: 70px; */
+    }
+    #security{
+        padding: 70px 10px 50px 10px;
+        margin: 0;
+        padding-top: 70px;
+        padding-bottom: 50px;
+    }
+    #lemon-flower{
+        padding: 0;
+        margin: 0;
+    }
+    #padlock{
+        width: 9%;
+        /* padding-top: 57px;         */
+        top: 20%;
+        left: 46%;
+    }
+    #security-p{
+        margin: 0;
+        padding: 0px 20px;
+    }
+    #security-p p, #security-p h3{
+        margin: 0;
+        text-align: center;
+    }
+    #section2{
+        padding: 60px 30px 20px 30px;
+    }
+    .intro-question{
+        text-align: center;
+    }
+    #section2 p{
+        font-size: 15px;
+        line-height: 35px;
+    }
+    #section2 h3{
+        line-height: 28px;
+        font-size: 28px;
+    }
+    #security-btn{
+        justify-items: center;
+        margin: 10px;
+        align-items: center;
+    }
+    #question{
+        text-align: center;
+        padding: 0;
+        margin: 0;
+    }
+    #automated-body p, #fixed-body p{
+        font-size: 15px;
+        line-height: 17px;
+    }
+    #automated{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #fixed{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #goal{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #emergency{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #dollar{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #rent{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #invokerDialog{
+        border-radius: 20px;
+        max-height: 600px;
+        min-width: 350px;
+    }
+    .dialog-h{
+        font-size: 40px;
+    }
+    .current{
+        font-size: 17px;
+        line-height: 17px;
+        text-align: left;
+    }  
+    #dialog-box{
+        margin-top: 20px;
+        padding: 5px;
+    }
+    #dialog-box p{
+        font-size: 13px;
+    }
+    #dialog-box, #flexN, #house, #safe, #target, #target2{
+        padding: 5px;
+    }
+    #dialog-box p, #flexN p, #house p, #safe p, #target p, #target2 p, #dollar p{
+        font-size: 13px;
+    }
+    #section3{
+        /* padding-bottom: 200px; */
+        /* justify-content: center; */
+    }
+    
+    #section3{
+        background-color: #060F21;
+        padding: 100px 20px 250px 20px;
+    }
+    #investify{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-color: #FFB8FF;
+        color: #6624CC;
+        margin: 0 auto;
+        padding: 10px 20px 30px 20px;
+        margin-bottom: 60px;
+    }
+    #start, #start-p{
+        text-align: center;
+    }
+    #start{
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        letter-spacing: -0.48px;
+        max-width: 750px;
+        width: 100%;
+        font-size: 40px;
+    }
+    #start-p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        max-width: 550px;
+        width: 100%;
+    }
+    #extra{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        max-width: 360px;
+    }
+    #section3b p, #section3b h6{
+        text-align: center;
+    }
+    #coperate{
+        /* margin-top: 200px; */
+        /* padding-top: 100px; */
+        /* height: 350px; */
+        padding-bottom: 100px;
+        width: 300px !important;
+        object-position: bottom !important;
+        object-fit: contain !important;
+    }
+    #section4{
+        /* padding: 10px -50px; */
+        padding: 130px 0px 150px 0px;
+        justify-content: center !important;
+    }
+    #video-body{
+        /* justify-content: center; */
+    }
+    #piggy-video{
+        /* width: 300px !important; */
+        margin: 0 ;
+        padding: 10px;
+        height: 200px;
+        width: 350px;
+        /* top: -250px !important; */
+        /* left: 10px !important; */
+        justify-content: center !important;
+        border: solid 10px white;
+    }
+    #saver{
+        padding: 15px;
+    }
+    #saver h1{
+        font-size: 50px;
+    }
+    #join h1{
+        font-size: 45px;
+        font-weight: 900;
+    }
+    #brown-flower img{
+        width: 300px;
+        margin: 0;
+        margin-left: -100px;
+    }
+    #pinkk-flower img{
+        width: 250px;
+        margin: 0;
+        /* padding-left: 150px; */
+        margin-left: 70px;
+        margin-bottom: 50px;
+    }
+    #open-house{
+        margin: 100px 10px 210px 10px;
+    }
+    #open-house-dotted{
+        padding: 20px;
+        border: solid 2px #3d4f60;
+        border-style: dashed;
+    }
+    #open-house-body{
+        padding: 50px 0px;
+    }
+    #open-house-body img{
+        max-width: 280px;
+        width: 100%;
+    }
+    #open-house-w{
+        padding: 10px;
+    }
+    #open-house-w h1{
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        letter-spacing: -3px;
+        font-size: 25px !important;
+        text-align: center;
+    }
+    #open-house-w p{
+        font-family: "Outfit", sans-serif;
+        font-weight: 500;
+        color: #3d4f60;
+        text-align: center;
+    }
+    #open-house-btn{
+        background-color: #1734CA;
+        font-weight: 500;
+        color: white;
+        margin: 0 50px;
+    }
+    #section6{
+        background-color: #F2F7F8;
+        height: 1500px;
+        padding: 50px 10px;
+        margin-bottom: 50px;
+    }
+    #join{
+        font-family: "Outfit", sans-serif;
+        max-width: 600px;
+        width: 100%;
+        font-weight: 900;
+        letter-spacing: -3px;
+    }
+    #people p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 17px;
+        padding-top: 10px;
+        color: #3d4f60;
+    }
+    #people h4{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 16px;
+        padding-top: 10px;
+        font-weight: 800;
+        letter-spacing: -1px;
+    }
+    #features-body p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        padding-right: 10px;
+    }
+    #features-body{
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        background-color: white;
+        width: 300px;
+        bottom: -40px;
+        text-align: center;
+        padding: 20px 0px 20px 30px;
+        border-radius: 20px;
+        margin-left: 5px;
+        left: 0;
+    }
+    #features-link img{
+        width: 130px !important;
+    }
+    #footera{
+        background-color: #060F21;
+    }
+    #foot-1{
+        margin-top: 100px;
+        padding: 0px 10px;
+    }
+    .foot-img1{
+        display: none;
+    }
+    .foot-img2{
+        display: none;
+    }
+    .middle{
+        padding: 50px 20px 50px 10px;
+    }
+    #download{
+        font-family: "Outfit", sans-serif;
+        font-size: 44px;
+        font-weight: 900;
+        letter-spacing: -1.33px;
+        align-content: center;
+        text-align: center;
+        color: white;
+    }
+    #button2{
+        padding: 0px;
+    }
+    .button-around{
+        padding: 20px;
+        border: solid 2px #3d4f60;
+        border-radius: 20px;
+        border-style: dashed;
+    }
+    #foot-btn1{
+        padding: 20px;
+    }
+    #foot-btn1 span, #foot-btn2 span{
+        font-size: 20px;
+    }
+    #foot-btn2{
+        margin-top: 10px;
+        background-color: black;
+        border: solid 1px #3d4f60;
+        color: #122231;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 600;
+        line-height: 27px;
+        letter-spacing: -0.48px;
+        padding: 20px;
+    }
+    #foot-btn2 span{
+        background-color: black;
+    }
+    #foot-list{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-content: space-between;
+        padding: 10px 20px;
+        border: none;
+        font-size: 13px;
+        font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    #foot-list li{
+        display: block;
+        padding: 30px 20px 0px 0px;
+        border: none;
+        margin: 0px;
+    }
+    .set-1 li img{
+        display: inline;
+        /* margin-right: 200px; */
+        /* display: none; */
+    }
+    #pigggy-logo{
+        /* background-color: white; */
+        margin: 0;
+    }
+    #scan{
+        /* display: block; */
+    }
+    #foot-list a{
+        color: #a3c2df;
+        text-decoration: none;
+        display: block;
+        font-size: 15px;
+        font-weight: 900;
+    }
+    #foot-list h6{
+        color: white;
+        display: block;
+        margin: 0;
+    }
+    #tesmot h6{
+        color: #a3c2df;
+        /* display: none; */
+        padding-right: 0 !important;
+    }
+    #better h6{
+        color: #a3c2df;
+    }
+    .browser-icon{
+        display: flex;
+    }
+}
+@media (min-width: 501px) and (max-width: 800px) {
+    #piggy-video{
+        /* width: 300px !important; */
+        /* margin: 0;
+        padding: 0;
+        height: 200px;
+        width: 280px; */
+        /* top: -250px !important; */
+        /* left: 35px !important;
+        justify-content: center !important; */
+        /* padding: auto; */
+    }
+    #intro-image{
+        width: 800px;
+        max-width: 100%;
+        margin: 0;
+        padding: 10px 30px;
+        border-radius: 50px;
+    }
+    #nav{
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+    #nav img{
+        width: 240px;
+    }
+    #nav-btn1{
+        margin:0;
+        padding: 10px 70px;
+    }
+    #nav-btn2{
+        margin:0;
+        padding: 10px 120px;
+    }    
+    #connects{
+        width: 100%;
+        max-width: 100%;
+        padding: 200px 15px 20px 15px;
+    }
+    #better-way h1{
+        font-size: 60px;
+        line-height: 55px;
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }    
+    #piggy-icon{
+        width: 40px;
+        height: 40px;
+    }
+    #Piggyvest-helps{
+        padding: 0px 10px 150px 10px;
+    }
+    #Piggyvest-helps p{
+        font-size: 18px;
+        text-align: center;
+        width: 1000px;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    #button{
+        justify-content: space-around;
+        padding: 10px 150px;
+    }
+    #btn-google, #btn-apple{
+        margin: 10px 0px;
+        margin-top: 15px;
+        padding: 10px 10px;
+        border-radius: 10px;
+    }
+    #btn-google span, #btn-apple span{
+        font-size: 15px;
+    }
+    #interaction{
+        /* padding-bottom: 70px; */
+    }
+    #security{
+        padding: 70px 16px 30px 16px;
+        /* margin: 0px 0px 30px 0px; */
+        background-color: #F2F7F8;
+        max-height: 2000px;
+    }
+    #lemon-flower{
+        padding: 0;
+        margin: 0;
+        width: 130px;
+    }
+    #padlock{
+        width: 7%;
+        /* padding-top: 57px;         */
+        top: 26%;
+        left: 47%;
+    }
+    #security-p{
+        margin: 0;
+        padding: 0px 10px;
+    }
+    #security-p p, #security-p h3{
+        margin: 0;
+        text-align: center;
+    }
+    #security-p p{
+        font-size: 18px;
+        padding: 0;
+    }
+    #security-p h3{
+        padding-top: 20px;
+        font-size: 35px;
+    }
+    #security-btn{
+        justify-items: center;
+        margin: 0px 20px 0px 80px;
+        align-items: center;
+        text-align: center;
+    }
+    #section2{
+        padding: 60px 20px 20px 20px;
+    }
+    #section2 p, #section2 h3{
+        text-align: center;
+    }
+    #section2 h6{
+        padding-bottom: 10px;        
+        text-align: center;
+        margin: 0;
+    }
+    #section2 h3{
+        line-height: 28px;
+        font-size: 46px;
+    }
+    #section2 p{
+        font-size: 23px;
+        line-height: 35px;
+        margin: 0;
+        margin-bottom: 40px;
+    }
+    #section2a{
+        margin: 0;
+        justify-content: center;
+    }
+    #section2b{
+        margin: 0;
+        justify-content: center;
+    }
+    #automated-sec{
+        margin: 0px 55px;
+        width: 370px !important;
+    }
+    #automated-body{        
+        border-radius: 15px !important;
+    }
+    #automated-body h4{
+        font-size: 30px;
+    }
+    #automated-body p{
+        font-size: 14px;
+        line-height: 20px;
+        text-align: left;
+        margin: 0;
+    }
+    #automated-body ol a{
+        text-align: left;
+        padding: 15px 0px !important;
+    }
+    #automated{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #fixed-sec{
+        margin: 0px 55px;
+        width: 370px !important;
+    }
+    #fixed-body{        
+        border-radius: 15px !important;
+    }
+    #fixed-body h4{
+        font-size: 30px;
+    }
+    #fixed-body p{
+        font-size: 14px;
+        line-height: 20px;
+        text-align: left;
+        margin: 0;
+    }
+    #fixed-body ol a{
+        text-align: left;
+        padding: 15px 0px !important;
+    }
+    #fixed{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #goal-sec{
+        margin: 0px 55px;
+        width: 370px !important;
+    }
+    #goal-body{        
+        border-radius: 15px !important;
+    }
+    #goal-body h4{
+        font-size: 30px;
+    }
+    #goal-body p{
+        font-size: 14px;
+        line-height: 20px;
+        text-align: left;
+        margin: 0;
+    }
+    #goal-body ol a{
+        text-align: left;
+        padding: 15px 0px !important;
+    }
+    #goal{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #emergency-sec{
+        margin: 0px 55px;
+        width: 370px !important;
+    }
+    #emergency-body{        
+        border-radius: 15px !important;
+        margin-top: 20px;
+    }
+    #emergency-body h4{
+        font-size: 30px;
+    }
+    #emergency-body p{
+        font-size: 14px;
+        line-height: 20px;
+        text-align: left;
+        margin: 0;
+    }
+    #emergency-body ol a{
+        text-align: left;
+        padding: 15px 0px !important;
+    }
+    #emergency{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #dollar-sec{
+        margin: 0px 55px;
+        width: 370px !important;
+    }
+    #dollar-body{        
+        border-radius: 15px !important;
+    }
+    #dollar-body h4{
+        font-size: 30px;
+    }
+    #dollar-body p{
+        font-size: 14px;
+        line-height: 20px;
+        text-align: left;
+        margin: 0;
+    }
+    #dollar-body ol a{
+        text-align: left;
+        padding: 15px 0px !important;
+    }
+    #dollar{
+        width: 200px !important; 
+        height: 150px !important;
+    }
+    #rent-sec{
+        margin: 0px 55px;
+        width: 370px !important;
+    }
+    #rent-body{        
+        border-radius: 15px !important;
+    }
+    #rent-body h4{
+        font-size: 30px;
+    }
+    #rent-body p{
+        font-size: 14px;
+        line-height: 20px;
+        text-align: left;
+        margin: 0;
+    }
+    #rent-body ol a{
+        text-align: left;
+        padding: 15px 0px !important;
+    }
+    #rent{
+        width: 200px !important; 
+        height: 150px !important;
+    }  
+    #section3{
+        background-color: #060F21;
+        padding: 100px 20px 250px 20px;
+    }
+    #investify{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-color: #FFB8FF;
+        color: #6624CC;
+        margin: 0 auto;
+        padding: 10px 20px 30px 20px;
+        margin-bottom: 40px;
+    }
+    .invest{
+        justify-content: center;
+        align-items: center;
+    }
+    #start, #start-p{
+        text-align: center;
+    }
+    #start{
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        letter-spacing: -0.48px;
+        max-width: 100%;
+        width: 100%;
+        font-size: 65px;
+        padding: 0px 60px;
+    }
+    #start-p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        /* max-width: 600px; */
+        width: 100%;
+        max-width: 100%;
+        align-items: center;
+        margin: 0;
+        padding: 0px 60px;
+    }
+    #extra{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        max-width: 360px;
+    }
+    #section3b{
+        justify-content: center;
+    }
+    #section3b p, #section3b h6{
+        text-align: center;
+    }
+    #coperate{
+        /* margin-top: 200px; */
+        /* padding-top: 100px; */
+        /* height: 350px; */
+        padding-bottom: 100px;
+        width: 300px !important;
+        object-position: bottom !important;
+        object-fit: contain !important;
+    }
+    #section4{
+        padding: 130px 0px 150px 0px;
+        justify-content: center !important;
+    }
+    #piggy-video{
+        padding: 0 !important;
+        height: 200px;
+        width: 630px;
+        justify-content: center !important;
+        border: solid 10px white;
+        margin: 0;
+    }
+    #brown-flower img{
+        width: 300px;
+        margin: 0;
+        margin-left: -100px;
+    }
+    #pinkk-flower img{
+        position: absolute;
+        margin: 0;
+        right: 0px;
+        bottom: 230px;
+        width: clamp(250px, 15%, 350px);
+    }
+    #saver{
+        padding: 15px;
+        margin-top: 100px;
+    }
+    #saver h1{
+        font-size: 50px;
+    }
+    #join h1{
+        font-size: 45px;
+        font-weight: 900;
+    }
+    #section5{
+        background-color: #060F21;
+        height: 850px;
+    }
+    #open-house{
+        margin: 100px 20px 210px 20px;
+    }
+    #open-house-dotted{
+        padding: 20px;
+        border: solid 2px #3d4f60;
+        border-style: dashed;
+    }
+    #open-house-body{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 50px 0px;
+        justify-content: center;
+        align-items: center;
+    }
+    #open-house-body img{
+        width: 85vw !important;
+        height: auto;
+        max-width: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    #open-house-w{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 10px;
+        align-items: center;
+        justify-content: center;
+    }
+    #open-house-w h1{
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        letter-spacing: -3px;
+        font-size: 80px !important;
+        text-align: center;
+    }
+    #open-house-w p{
+        font-family: "Outfit", sans-serif;
+        font-weight: 500;
+        color: #3d4f60;
+        text-align: center;
+    }
+    #open-house-btn{
+        background-color: #1734CA;
+        font-weight: 500;
+        color: white;
+        /* margin: 0 50px; */
+        justify-content: center;
+    }
+    #section6{
+        background-color: #F2F7F8;
+        height: 1000px;
+        padding: 50px 20px;
+        margin-bottom: 50px;
+    }
+    #join{
+        font-family: "Outfit", sans-serif;
+        max-width: none !important;
+        width: 100%;
+        font-weight: 900;
+        letter-spacing: -3px;
+        text-align: center;
+    }
+    #join h1{
+        font-size: 55px;
+    }
+    #people p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 17px;
+        padding-top: 10px;
+        color: #3d4f60;
+    }
+    #people-container{
+        /* padding: 50px; */
+    }
+    #people h4{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 16px;
+        padding-top: 10px;
+        font-weight: 800;
+        letter-spacing: -1px;
+    }
+    #features-body p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        padding-right: 10px;
+    }
+    #features-body{
+        position: relative;
+        justify-content: center;
+        background-color: white;
+        width: 100%;
+        top: 200px;
+        text-align: center;
+        padding: 20px 0px 20px 30px;
+        border-radius: 20px;
+        /* margin: 0px 5px 20px; */
+        left: 0px;
+    }
+    #features-link img{
+        width: 130px !important;
+    }
+    #footera{
+        background-color: #060F21;
+    }
+    #foot-1{
+        margin-top: 100px;
+        padding: 0px 10px;
+    }
+    .foot-img1{
+        display: none;
+    }
+    .foot-img2{
+        display: none;
+    }
+    .middle{
+        padding: 50px 20px 50px 10px;
+    }
+    #download{
+        font-family: "Outfit", sans-serif;
+        font-size: 44px;
+        font-weight: 900;
+        letter-spacing: -1.33px;
+        align-content: center;
+        text-align: center;
+        color: white;
+    }
+    #button2{
+        padding: 0px;
+    }
+    .button-around{
+        padding: 20px;
+        border: solid 2px #3d4f60;
+        border-radius: 20px;
+        border-style: dashed;
+    }
+    #foot-btn1{
+        padding: 20px;
+    }
+    #foot-btn1 span, #foot-btn2 span{
+        font-size: 20px;
+    }
+    #foot-btn2{
+        margin-top: 10px;
+        background-color: black;
+        border: solid 1px #3d4f60;
+        color: #122231;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 600;
+        line-height: 27px;
+        letter-spacing: -0.48px;
+        padding: 20px;
+    }
+    #foot-btn2 span{
+        background-color: black;
+    }
+    #foot-list{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-content: space-between;
+        padding: 10px 20px;
+        border: solid 2px #a3c2df;
+        border-style: dashed;
+        border-bottom: none;
+        border-right: none;
+        border-left: none;
+        /* font-size: 13px; */
+        font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    #foot-list li{
+        display: block;
+        padding: 30px 20px 0px 20px;
+        border: none;
+        margin: 0px;
+    }
+    .set-1 li img{
+        display: inline;
+        /* margin-right: 200px; */
+        /* display: none; */
+    }
+    #pigggy-logo{
+        /* background-color: white; */
+        margin: 0;
+    }
+    #scan{
+        /* display: block; */
+    }
+    #foot-list a{
+        color: #a3c2df;
+        text-decoration: none;
+        display: block;
+        font-size: 20px;
+        font-weight: 900;
+    }
+    #foot-list h6{
+        color: white;
+        display: block;
+        margin: 0;
+    }
+    #tesmot h6{
+        color: #a3c2df;
+        /* display: none; */
+    }
+    .browser-icon{
+        display: flex;
+    }    
+    #better h6{
+        color: #a3c2df;
+        font-size: 15px;
+        width: 100px;
+    }
+}
+
+@media (min-width: 801px) and (max-width: 1000px) {
+    
+    #better-way h1{
+        font-size: 60px;
+        line-height: 55px;
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }    
+    #piggy-icon{
+        width: 40px;
+        height: 40px;
+    }
+    #Piggyvest-helps{
+        padding: 0px 10px 150px 10px;
+    }
+    #Piggyvest-helps p{
+        font-size: 18px;
+        text-align: center;
+        width: 1000px;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    #button{
+        justify-content: space-around;
+        padding: 10px 150px;
+    }
+    #btn-google, #btn-apple{
+        margin: 10px 0px;
+        margin-top: 15px;
+        padding: 10px 10px;
+        border-radius: 10px;
+    }
+    #btn-google span, #btn-apple span{
+        font-size: 15px;
+    }
+    #section1{
+        background-color: #F2F7F8;
+        max-height: 1700px;
+    }    
+    #security{
+        padding-top: 130px;
+        padding-bottom: 90px;
+        justify-content: center;
+    }
+    #security-p, #security-p p{
+        text-align: center;
+    }
+    #padlock{
+        width: 5%;
+        top: 28%;
+        left: 48%;
+    }    
+    #lemon-flower{
+        padding: 0;
+        margin: 0;
+        width: 140px;
+    }
+    #section2{
+        padding: 60px 20px 20px 20px;
+    }
+    #section2 p, #section2 h3{
+        text-align: center;
+    }
+    #section2 h6{
+        padding-bottom: 10px;        
+        text-align: center;
+        margin: 0;
+    }
+    #section2 h3{
+        line-height: 28px;
+        font-size: 46px;
+    }
+    #section2 p{
+        font-size: 23px;
+        line-height: 35px;
+        margin: 0;
+        margin-bottom: 40px;
+    }    
+    #section2a{
+        margin: 0;
+        padding: 0px 30px;
+        justify-content: center;
+    }
+    #section3{
+        text-align: center;
+        justify-content: center;
+        align-items: center !important;
+        padding-left: 150px;
+        padding-right: 150px;
+    }
+    #investify-w{
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    #start, #start-p{
+        text-align: center;
+    }
+    #start{
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        letter-spacing: -0.48px;
+        max-width: 100%;
+        width: 100%;
+        font-size: 55px;
+    }
+    #start-p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        max-width: 100%;
+        width: 100%;
+        font-size: 20px;
+    }
+    #extra{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        max-width: 360px;
+    }
+    #section3b{
+        display: grid;
+        justify-content: center;
+    }    
+    #section4{
+        background-color: #F2F7F8;
+        height: 900px;
+        padding: 130px 20px 150px 20px;
+    }
+    #piggy-video{
+        border: solid 10px white;
+    }
+    #section5{
+        background-color: #060F21;
+        height: 900px;
+    }
+    #open-house{
+        margin: 50px 150px;
+    }
+    #open-house-dotted{
+        padding: 20px;
+        border: solid 2px #3d4f60;
+        border-style: dashed;
+    }
+    #open-house-body{
+        padding: 100px 0px;
+        justify-content: center;
+        align-items: center;
+    }
+    #open-house-body img{
+        /* max-width: 100%; */
+        padding: 0;
+        width: 1200px;
+        margin: 0;
+    }
+    #open-house-w h1{
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        letter-spacing: -3px;
+        font-size: 84px;
+        text-align: center;
+    }
+    #open-house-w p{
+        font-family: "Outfit", sans-serif;
+        font-weight: 500;
+        color: #3d4f60;
+        text-align: center;
+    }
+    #open-house-btn{
+        background-color: #1734CA;
+        font-weight: 500;
+        color: white;
+        text-align: center;
+    }    
+    .foot-img1{
+        display: none;
+    }
+    .foot-img2{
+        display: none;
+    }
+    #features-body p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        padding-right: 10px;
+    }
+    #features-body{
+        position: relative;
+        justify-content: center;
+        background-color: white;
+        width: 100%;
+        top: 150px;
+        text-align: center;
+        padding: 20px 0px 20px 30px;
+        border-radius: 20px;
+        /* margin: 0px 5px 20px; */
+        left: 0px;
+    }
+    #features-link img{
+        width: 100px !important;
+    }
+    #foot-list{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-content: space-between;
+        padding: 10px 20px;
+        border: solid 2px #a3c2df;
+        border-style: dashed;
+        border-bottom: none;
+        border-right: none;
+        border-left: none;
+        /* font-size: 13px; */
+        font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    #foot-list li{
+        display: block;
+        padding: 30px 20px 0px 20px;
+        border: none;
+        margin: 0px;
+    }
+    .set-1 li img{
+        display: inline;
+        /* margin-right: 200px; */
+        /* display: none; */
+    }
+    #pigggy-logo{
+        /* background-color: white; */
+        margin: 0;
+    }
+    #scan{
+        /* display: block; */
+    }
+    #foot-list a{
+        color: #a3c2df;
+        text-decoration: none;
+        display: block;
+        font-size: 20px;
+        font-weight: 900;
+    }
+    #foot-list h6{
+        color: white;
+        display: block;
+        margin: 0;
+    }
+    #tesmot h6{
+        color: #a3c2df;
+        /* display: none; */
+    }
+    .browser-icon{
+        display: flex;
+    }
+    #better h6{
+        color: #a3c2df;
+        font-size: 15px;
+        width: 100px;
+    }
+
+}
+
+@media (min-width: 1001px) and (max-width: 1300px) {
+    #nav{
+        padding: 10px 10px 30px;
+    }
+    #nav-btn1{
+        margin-left: 250px;
+    }
+    #section2{
+        padding: 40px;
+        justify-content: center;
+    }
+    #section3{
+        background-color: #060F21;
+        padding: 150px 20px 250px 20px;
+    }
+    #section3 h1, #section3 p, #invest{
+        
+    }
+    .foot-img1{
+        display: none;
+    }
+    .foot-img2{
+        display: none;
+    }
+    
+    #features-body p{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        padding-right: 10px;
+    }
+    #features-body{
+        position: relative;
+        justify-content: center;
+        background-color: white;
+        width: 100%;
+        top: 120px;
+        text-align: center;
+        padding: 20px 0px 20px 30px;
+        border-radius: 20px;
+        /* margin: 0px 5px 20px; */
+        left: 0px;
+    }
+    #features-link img{
+        width: 100px !important;
+    }
+    #foot-list{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        justify-content: space-between;
+        padding: 10px 20px;
+        border: solid 2px #a3c2df;
+        border-style: dashed;
+        border-bottom: none;
+        border-right: none;
+        border-left: none;
+        /* font-size: 13px; */
+        font-family: "Plus Jakarta Sans", sans-serif;
+    }
+    #foot-list li{
+        display: block;
+        padding: 30px 20px 0px 20px;
+        border: none;
+        margin: 0px;
+    }
+    .set-1 li img{
+        display: inline;
+        /* margin-right: 200px; */
+        /* display: none; */
+    }
+    #pigggy-logo{
+        /* background-color: white; */
+        color: white;
+        margin: 0;
+    }
+    #scan{
+        /* display: block; */
+    }
+    #foot-list a{
+        color: #a3c2df;
+        text-decoration: none;
+        display: block;
+        font-size: 15px;
+        font-weight: 900;
+    }
+    #foot-list h6{
+        color: white;
+        display: block;
+        margin: 0;
+    }
+    #tesmot h6{
+        color: #a3c2df;
+        /* display: none; */
+    }    
+    #better h6{
+        color: #a3c2df;
+        font-size: 15px;
+        width: 100px;
+    }
+    .browser-icon{
+        display: flex;
+    }
+
+}
+
+/* * { outline: 1px solid red !important; } */
