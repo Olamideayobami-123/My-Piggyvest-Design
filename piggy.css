@@ -11,7 +11,9 @@
         opacity: 1;
         scale: 1;
     }
-
+    #connects{
+        overflow-x: hidden;
+    }
     #nav-lists{
         color: #3d4f60;
         font-weight: 600;
