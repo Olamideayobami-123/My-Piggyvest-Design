@@ -11,8 +11,9 @@
         opacity: 1;
         scale: 1;
     }
-    #connects{
+    #better-way h1{
         overflow-x: hidden;
+        caret-color: transparent;
     }
     #nav-lists{
         color: #3d4f60;
